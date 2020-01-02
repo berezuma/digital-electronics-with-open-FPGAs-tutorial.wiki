@@ -1,4 +1,4 @@
-[] (https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/raw/master/wiki/portada/alicia-maker.jpg)
+![](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/raw/master/wiki/portada/alicia-maker.jpg)
 
 #Elektronika digitaleko tutoriala makerentzat FPGA libreekin
 
