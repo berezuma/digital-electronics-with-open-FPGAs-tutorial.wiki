@@ -1,10 +1,10 @@
 ![](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/raw/master/wiki/portada/alicia-maker.jpg)
 
-#Elektronika digitaleko tutoriala makerentzat FPGA libreekin
+#Elektronika digitaleko tutoriala "Maker"-entzat FPGA libreekin
 
-Kaixo! Ni berezuma naiz, eta** mikrotutorial honetan,** Maker-entzako elektronika digitala ikastaroari ekingo diogu, FPG libreak erabiliz**. Ikastaro hau osorik Obijuan-ek egin du eta berari eman behar zaizkio eskerrak. Nik euskaratu eta niretzako moldatu baino ez dut egin bertan dagoen ikastaroa.
+Kaixo! Ni berezuma naiz, eta mikrotutorial honetan, Maker-entzako elektronika digitala ikastaroari ekingo diogu, FPGA libreak erabiliz. Ikastaro hau osorik Obijuan-ek egin du eta berari eman behar zaizkio eskerrak. Nik euskaratu eta niretzako moldatu baino ez dut egin berak egindako ikastaroa.
 
-Helburua da** hardware-pentsamendua** modu praktikoan** irakastea, 0 minututik aurrera zirkuituak eginez
+Helburua da hardware-pentsamendua modu praktikoan irakastea, 0 minututik aurrera zirkuituak eginez
 
 Hasi [tutorial 1] -tik (https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/wiki/Video-1:-Electr%C3%B3nica-digital-para-todos) eta jarraitu honako hauekin. Kontzeptuak pixkanaka sartuz doaz, baina modu praktikoan. Zoaz zeure erritmora
 
