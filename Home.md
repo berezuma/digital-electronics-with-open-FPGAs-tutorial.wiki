@@ -6,7 +6,7 @@ Kaixo! Ni berezuma naiz, eta mikrotutorial honetan, Maker-entzako elektronika di
 
 Helburua da hardware-pentsamendua modu praktikoan irakastea, 0 minututik aurrera zirkuituak eginez
 
-Hasi [tutorial 1](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/wiki/Video-1:-Electr%C3%B3nica-digital-para-todos)-tik eta jarraitu honako hauekin. Kontzeptuak pixkanaka sartuz doaz, baina modu praktikoan. Zoaz zeure erritmora
+Hasi [tutorial 1](https://github.com/berezuma/digital-electronics-with-open-FPGAs-tutorial/wiki/Video-1:-Electr%C3%B3nica-digital-para-todos)-tik eta jarraitu honako hauekin. Kontzeptuak pixkanaka sartuz doaz, baina modu praktikoan. Zoaz zeure erritmora
 
 Hasi gara!
 
