@@ -1,6 +1,6 @@
 [Hasiera](https://github.com/berezuma/digital-electronics-with-open-FPGAs-tutorial/wiki)
 
-#Bideoak
+**## Bideoak**
 
 1. [Elektronika digitala guztiontzat](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/wiki/Video-1:-Electronica-digital-para-todos)
 
