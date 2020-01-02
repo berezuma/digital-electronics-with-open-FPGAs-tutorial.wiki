@@ -2,11 +2,11 @@
 
 #Elektronika digitaleko tutoriala makerentzat FPGA libreekin
 
-Kaixo! Ni obijuan naiz, eta** mikrotutorial honetan,** Makerentzako elektronika digitala ikastaroari ekin genion, FPG libreak erabiliz**. Ikastaro desberdina da, zuk ikusitakoaren guztiz bestelakoa. Helburua da** hardware-pentsamendua** modu praktikoan** irakastea, 0 minututik aurrera zirkuituak eginez
+Kaixo! Ni berezuma naiz, eta** mikrotutorial honetan,** Maker-entzako elektronika digitala ikastaroari ekingo diogu, FPG libreak erabiliz**. Ikastaro hau osorik Obijuan-ek egin du eta berari eman behar zaizkio eskerrak. Nik euskaratu eta niretzako moldatu baino ez dut egin bertan dagoen ikastaroa.
+
+Helburua da** hardware-pentsamendua** modu praktikoan** irakastea, 0 minututik aurrera zirkuituak eginez
 
 Hasi [tutorial 1] -tik (https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/wiki/Video-1:-Electr%C3%B3nica-digital-para-todos) eta jarraitu honako hauekin. Kontzeptuak pixkanaka sartuz doaz, baina modu praktikoan. Zoaz zeure erritmora
-
-Aukeran,** Jedi** Akademian parte har dezakezu, ariketak 1. tutorean adierazten den bezala bidaliz eta** Bitpoints** jasoz,** mailatik*** mailara igoaraziz eta** ikasturtetik** ikasturtera igaroz. Akademian sartzeko, 1*** tutoretzatik hasi eta jarraibideak bete behar dituzu.** Matrikulazioa irekita dagoen aldietan bakarrik bidali ahal izango duzu zure lehen ariketa**. Hortik aurrera barruan egongo zara jada, eta nahi duzunean bidali ahal izango dituzu ariketak.
 
 Hasi gara!
 
